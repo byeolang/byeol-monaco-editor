@@ -1,7 +1,7 @@
 export const byeolLanguage = {
   keywords: [
     'def', 'as', 'is', 'ctor', 'in', 'next', 'else',
-    'for', 'if', 'ret', 'while', 'with', 'pack', 'break', 'get',
+    'for', 'if', 'ret', 'while', 'with', 'pod', 'break', 'get',
     'set', 'end', 'true', 'false', 'only', 'enum'
   ],
 
